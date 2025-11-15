@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GABSKY STORE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Tajawal', sans-serif;
+    }
+
+    body {
+      background-image: url('gg1.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .top-layer {
+      position: relative;
+      z-index: 5;
+    }
+
+    .logo {
+      width: 130px;
+      height: 130px;
+      border-radius: 20px;
+      margin: 20px auto;
+      display: block;
+      box-shadow: 0 0 20px #00ffcc;
+    }
+
+    h1 {
+      font-size: 30px;
+      text-shadow: 0 0 15px #00ffcc;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      position: relative;
+      z-index: 10;
+    }
+
+    h1 svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .link-box {
+      background: rgba(0, 0, 0, 0.65);
+      border-radius: 15px;
+      padding: 15px;
+      margin: 15px auto;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 0 20px #00ffcc;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      position: relative;
+      z-index: 5;
+    }
+
+    .link-box:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #00ffff;
+    }
+
+    .link-box i {
+      font-size: 24px;
+      color: #00ffff;
+    }
+
+    .link-box a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      box-shadow: 0 0 20px #00ffcc;
+      cursor: pointer;
+      z-index: 20;
+    }
+
+    .whatsapp-menu {
+      position: fixed;
+      bottom: 95px;
+      right: 25px;
+      background: rgba(0,0,0,0.85);
+      border-radius: 15px;
+      box-shadow: 0 0 20px #00ffcc;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 10px;
+      z-index: 20;
+    }
+
+    .whatsapp-menu a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      background: #25D366;
+      padding: 10px 15px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .whatsapp-menu a:hover {
+      background: #1ebe5c;
+    }
+  </style>
+</head>
+
+<body>
+
+  <img src="gg.jpg" alt="GABSKY Logo" class="logo top-layer">
+
+  <h1 class="top-layer">
+    GABSKY STORE
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="#1877F2"/>
+      <path d="M10 14.5l-2.5-2.5L6 13.5l4 4 8-8-1.5-1.5L10 14.5z" fill="#fff"/>
+    </svg>
+  </h1>
+
+  <div class="link-box top-layer">
+    <i class="fa-brands fa-whatsapp"></i>
+    <a href="https://chat.whatsapp.com/HnUnx3qPjDkAFDY25w8U9P" target="_blank">جروب الشحن</a>
+  </div>
+
+  <div class="link-box top-layer">
+    <i class="fa-brands fa-whatsapp"></i>
+    <a href="https://whatsapp.com/channel/0029ValQodb5kg74yfDywq2b" target="_blank">قناة إثباتات الشحن</a>
+  </div>
+
+  <div class="link-box top-layer">
+    <i class="fa-brands fa-facebook"></i>
+    <a href="https://www.facebook.com/61564100495266/posts/122120261054470016/?mibextid=rS40aB7S9Ucbxw6v" target="_blank">بوست الضمان</a>
+  </div>
+
+  <div class="whatsapp-float" onclick="toggleMenu()">
+    <i class="fa-brands fa-whatsapp"></i>
+  </div>
+
+  <div class="whatsapp-menu" id="whatsappMenu">
+    <a href="https://wa.me/+201019068480?text=سجلني+يحب" target="_blank">رقم الشحن</a>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('whatsappMenu');
+      menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+    }
+  </script>
+
+</body>
+</html>
